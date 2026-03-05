@@ -1,0 +1,76 @@
+name: restaurant
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # SQLite local database
+  sqflite: ^2.4.2
+
+  # File path management
+  path: ^1.9.1
+
+  # Access app directory (for saving images)
+  path_provider: ^2.1.5
+
+  # Pick images from gallery/camera
+  image_picker: ^1.2.1
+
+  # State management
+  provider: ^6.1.5+1
+
+  # Date, currency formatting
+  intl: ^0.20.2
+  timezone: ^0.9.2
+
+  # Local notifications
+  flutter_local_notifications: 17.2.2
+
+  # PDF generation
+  pdf: ^3.11.3
+
+  # Printing / sharing PDF
+  printing: ^5.14.2
+
+  # Simple key-value storage (session, theme)
+  shared_preferences: ^2.5.4
+
+  # Splash screen customization (optional)
+  flutter_native_splash: ^2.4.7
+
+  # App icon generation (optional)
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Integration testing
+  integration_test:
+    sdk: flutter
+
+  # Recommended lints
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # To add assets, uncomment and add your files
+  assets:
+    - assets/
+  #   - assets/icons/
+
+  # To add custom fonts, uncomment and add your font files
+  # fonts:
+  #   - family: YourFont
+  #     fonts:
+  #       - asset: fonts/YourFont-Regular.ttf
